@@ -31,78 +31,51 @@ My current learning path combines **SQL, Excel, Power BI, and Python** with hand
 
 ```mermaid
 flowchart TB
-    A(["DATA ANALYTICS<br/>CURRENT FOCUS"])
-    A --> B["SQL & DATABASES"]
-    A --> C["EXCEL"]
-    A --> D["PYTHON"]
-    A --> E["POWER BI"]
-    A --> F["GIT & GITHUB"]
+    A["DATA ANALYTICS<br/>CURRENT FOCUS"]
 
-    classDef main fill:#542078,stroke:#C084FC,color:#FFFFFF,stroke-width:2px
-    classDef item fill:#30134B,stroke:#A855F7,color:#F3E8FF,stroke-width:1.5px
+    subgraph SKILLS["CORE SKILLS"]
+        direction LR
+        B["SQL<br/><small>Queries · Joins · Aggregations</small>"]
+        C["EXCEL<br/><small>Formulas · Data Cleaning</small>"]
+        D["PYTHON<br/><small>Pandas · NumPy · EDA</small>"]
+        E["POWER BI<br/><small>Modeling · DAX · Dashboards</small>"]
+    end
 
-    class A main
-    class B,C,D,E,F item
+    A --> SKILLS
 
-    linkStyle default stroke:#8B5CF6,stroke-width:1.5px
+    F["WORKFLOW<br/><small>Git · GitHub · Documentation</small>"]
+    SKILLS --> F
+
+    classDef heading fill:#21152D,stroke:#A855F7,color:#F3E8FF,stroke-width:2px
+    classDef skill fill:#17121F,stroke:#6D28D9,color:#E9D5FF,stroke-width:1px
+    classDef workflow fill:#30134B,stroke:#C084FC,color:#FFFFFF,stroke-width:1.5px
+
+    class A heading
+    class B,C,D,E skill
+    class F workflow
+
+    linkStyle default stroke:#6D28D9,stroke-width:1.2px
+    style SKILLS fill:#100D19,stroke:#39234D,color:#C084FC
 ```
 
 ## Learning Roadmap
 
 ```mermaid
 flowchart LR
-    A(["DATA<br/>FOUNDATIONS"])
+    A["01<br/>FOUNDATION<br/><small>SQL · Excel</small>"]
+    B["02<br/>ANALYSIS<br/><small>Python · EDA</small>"]
+    C["03<br/>BUSINESS INTELLIGENCE<br/><small>Power BI · DAX</small>"]
+    D["04<br/>PORTFOLIO<br/><small>End-to-End Projects</small>"]
 
-    subgraph S1["01 · FOUNDATION"]
-        B["SQL & EXCEL"]
-        B1["Data Queries"]
-        B2["Cleaning & Analysis"]
-        B --> B1 --> B2
-    end
+    A --> B --> C --> D
 
-    subgraph S2["02 · ANALYTICS"]
-        C["PYTHON"]
-        C1["Pandas & NumPy"]
-        C2["Exploratory Analysis"]
-        C --> C1 --> C2
-    end
+    classDef phase fill:#17121F,stroke:#6D28D9,color:#E9D5FF,stroke-width:1.5px
+    classDef final fill:#30134B,stroke:#C084FC,color:#FFFFFF,stroke-width:2px
 
-    subgraph S3["03 · BI"]
-        D["POWER BI"]
-        D1["Data Modeling"]
-        D2["DAX & Dashboards"]
-        D --> D1 --> D2
-    end
+    class A,B,C phase
+    class D final
 
-    subgraph S4["04 · PORTFOLIO"]
-        E["BUSINESS PROJECTS"]
-        E1["End-to-End Analysis"]
-        E2["Insights & Recommendations"]
-        E --> E1 --> E2
-    end
-
-    A --> B
-    B2 --> C
-    C2 --> D
-    D2 --> E
-    E2 --> F(["DATA ANALYST<br/>READY TO APPLY"])
-
-    classDef start fill:#542078,stroke:#C084FC,color:#FFFFFF,stroke-width:2px
-    classDef phase fill:#30134B,stroke:#A855F7,color:#F3E8FF,stroke-width:1.5px
-    classDef detail fill:#100D19,stroke:#6D28D9,color:#D8B4FE
-    classDef finish fill:#6D28D9,stroke:#E9D5FF,color:#FFFFFF,stroke-width:2px
-
-    class A start
-    class B,C,D,E phase
-    class B1,B2,C1,C2,D1,D2,E1,E2 detail
-    class F finish
-
-    style S1 fill:#100D19,stroke:#6D28D9,color:#D8B4FE
-    style S2 fill:#100D19,stroke:#6D28D9,color:#D8B4FE
-    style S3 fill:#100D19,stroke:#6D28D9,color:#D8B4FE
-    style S4 fill:#100D19,stroke:#6D28D9,color:#D8B4FE
-
-    linkStyle default stroke:#8B5CF6,stroke-width:1.5px
+    linkStyle default stroke:#8B5CF6,stroke-width:2px
 ```
 ## Tools & Technologies
 
@@ -141,26 +114,21 @@ Explore my notebooks and data work on [Kaggle](https://www.kaggle.com/mahmoudwes
 ```mermaid
 flowchart LR
     A(["BUSINESS<br/>QUESTION"])
-    B["DATA<br/>COLLECTION"]
-    C["DATA<br/>PREPARATION"]
-    D["EXPLORATORY<br/>ANALYSIS"]
-    E["VISUALIZATION<br/>& DASHBOARDS"]
-    F["INSIGHTS<br/>& FINDINGS"]
-    G(["BUSINESS<br/>DECISIONS"])
+    B["DATA<br/>PREPARATION"]
+    C["EXPLORATORY<br/>ANALYSIS"]
+    D["VISUALIZATION<br/>& REPORTING"]
+    E["ACTIONABLE<br/>INSIGHTS"]
+    F(["BUSINESS<br/>DECISIONS"])
 
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> G
-    G -. "Feedback & New Questions" .-> A
+    A --> B --> C --> D --> E --> F
 
-    classDef endpoint fill:#542078,stroke:#C084FC,color:#FFFFFF,stroke-width:2px
-    classDef process fill:#30134B,stroke:#A855F7,color:#F3E8FF,stroke-width:1.5px
+    classDef start fill:#21152D,stroke:#A855F7,color:#F3E8FF,stroke-width:2px
+    classDef process fill:#17121F,stroke:#6D28D9,color:#E9D5FF,stroke-width:1.5px
+    classDef outcome fill:#30134B,stroke:#C084FC,color:#FFFFFF,stroke-width:2px
 
-    class A,G endpoint
-    class B,C,D,E,F process
+    class A start
+    class B,C,D process
+    class E,F outcome
 
     linkStyle default stroke:#8B5CF6,stroke-width:1.5px
 ```
