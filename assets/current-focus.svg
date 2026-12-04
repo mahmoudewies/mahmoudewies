@@ -1,0 +1,201 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090713"/>
+      <stop offset="0.55" stop-color="#10091f"/>
+      <stop offset="1" stop-color="#070611"/>
+    </linearGradient>
+
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c084fc"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#211438" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#100b20" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#e9d5ff"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M54 0H0V54" fill="none" stroke="#8b5cf6" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="820" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="820" rx="28" fill="url(#grid)"/>
+
+  <!-- Ambient light -->
+  <ellipse cx="800" cy="300" rx="600" ry="300" fill="#6d28d9" opacity=".08"/>
+  <path d="M0 170 C220 40 330 340 540 190 S900 60 1110 190 S1400 330 1600 120"
+        fill="none" stroke="#8b5cf6" stroke-opacity=".25" stroke-width="3"/>
+  <path d="M0 185 C220 55 330 355 540 205 S900 75 1110 205 S1400 345 1600 135"
+        fill="none" stroke="#a855f7" stroke-opacity=".18" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="800" y="115" font-size="22" letter-spacing="8"
+          fill="#c084fc">DATA ANALYTICS</text>
+
+    <text x="800" y="205" font-size="78" font-weight="700"
+          fill="url(#title)">CURRENT FOCUS</text>
+
+    <text x="800" y="255" font-size="25" letter-spacing="3"
+          fill="#c4b5fd">Building skills. Creating impact.</text>
+
+    <rect x="690" y="285" width="220" height="5" rx="3"
+          fill="url(#purple)" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- Skill Cards -->
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+
+    <!-- SQL -->
+    <g transform="translate(55 350)">
+      <rect width="280" height="330" rx="22" fill="url(#card)"
+            stroke="#8b5cf6" stroke-width="2"/>
+      <rect x="1" y="1" width="278" height="328" rx="21"
+            fill="none" stroke="#c084fc" stroke-opacity=".25"/>
+
+      <g transform="translate(140 95)" filter="url(#softGlow)">
+        <ellipse cx="0" cy="-35" rx="58" ry="22" fill="#a855f7"/>
+        <path d="M-58 -35V35C-58 48 -32 58 0 58S58 48 58 35V-35"
+              fill="#6d28d9"/>
+        <ellipse cx="0" cy="35" rx="58" ry="22" fill="#7c3aed"/>
+        <ellipse cx="0" cy="0" rx="58" ry="22" fill="#9333ea"/>
+        <ellipse cx="0" cy="-35" rx="58" ry="22" fill="#c084fc"/>
+        <ellipse cx="0" cy="-35" rx="35" ry="12" fill="#4c1d95"/>
+      </g>
+
+      <text x="140" y="205" font-size="32" font-weight="700" fill="#f5f3ff">SQL</text>
+      <rect x="115" y="225" width="50" height="3" rx="2" fill="#a855f7"/>
+      <text x="140" y="265" font-size="19" fill="#d8b4fe">Queries · Joins</text>
+      <text x="140" y="295" font-size="19" fill="#d8b4fe">Aggregations</text>
+    </g>
+
+    <!-- Excel -->
+    <g transform="translate(365 350)">
+      <rect width="280" height="330" rx="22" fill="url(#card)"
+            stroke="#8b5cf6" stroke-width="2"/>
+      <rect x="1" y="1" width="278" height="328" rx="21"
+            fill="none" stroke="#c084fc" stroke-opacity=".25"/>
+
+      <g transform="translate(140 95)">
+        <rect x="-48" y="-52" width="100" height="110" rx="12"
+              fill="#166534"/>
+        <rect x="-32" y="-38" width="84" height="82" rx="7"
+              fill="#22c55e"/>
+        <rect x="-72" y="-20" width="72" height="72" rx="8"
+              fill="#15803d" filter="url(#softGlow)"/>
+        <text x="-36" y="28" font-size="58" font-weight="700"
+              fill="#ffffff">X</text>
+        <path d="M12 -25H42M12 -5H42M12 15H42"
+              stroke="#bbf7d0" stroke-width="3" opacity=".6"/>
+      </g>
+
+      <text x="140" y="205" font-size="32" font-weight="700" fill="#f5f3ff">EXCEL</text>
+      <rect x="115" y="225" width="50" height="3" rx="2" fill="#a855f7"/>
+      <text x="140" y="265" font-size="19" fill="#d8b4fe">Formulas · Analysis</text>
+      <text x="140" y="295" font-size="19" fill="#d8b4fe">Data Cleaning</text>
+    </g>
+
+    <!-- Python -->
+    <g transform="translate(675 350)">
+      <rect width="280" height="330" rx="22" fill="url(#card)"
+            stroke="#8b5cf6" stroke-width="2"/>
+      <rect x="1" y="1" width="278" height="328" rx="21"
+            fill="none" stroke="#c084fc" stroke-opacity=".25"/>
+
+      <g transform="translate(140 95)" filter="url(#softGlow)">
+        <path d="M-5 -65C-45 -65 -55 -55 -55 -30V-5H5V5H-55V30C-55 55 -35 65 5 65H30C55 65 55 45 55 20V-5H-5V-15H55V-40C55 -60 35 -65 -5 -65Z"
+              fill="#3b82f6"/>
+        <path d="M5 65C45 65 55 55 55 30V5H-5V-5H55V-30C55 -55 35 -65 -5 -65H-30C-55 -65 -55 -45 -55 -20V5H5V15H-55V40C-55 60 -35 65 5 65Z"
+              fill="#facc15" opacity=".9"/>
+        <circle cx="-25" cy="-38" r="5" fill="#0f172a"/>
+        <circle cx="25" cy="38" r="5" fill="#0f172a"/>
+      </g>
+
+      <text x="140" y="205" font-size="32" font-weight="700" fill="#f5f3ff">PYTHON</text>
+      <rect x="115" y="225" width="50" height="3" rx="2" fill="#a855f7"/>
+      <text x="140" y="265" font-size="19" fill="#d8b4fe">Pandas · NumPy</text>
+      <text x="140" y="295" font-size="19" fill="#d8b4fe">EDA</text>
+    </g>
+
+    <!-- Power BI -->
+    <g transform="translate(985 350)">
+      <rect width="280" height="330" rx="22" fill="url(#card)"
+            stroke="#8b5cf6" stroke-width="2"/>
+      <rect x="1" y="1" width="278" height="328" rx="21"
+            fill="none" stroke="#c084fc" stroke-opacity=".25"/>
+
+      <g transform="translate(140 105)" filter="url(#softGlow)">
+        <rect x="-65" y="5" width="34" height="65" rx="7" fill="#facc15"/>
+        <rect x="-20" y="-30" width="34" height="100" rx="7" fill="#fbbf24"/>
+        <rect x="25" y="-65" width="34" height="135" rx="7" fill="#f59e0b"/>
+        <path d="M-80 78H80" stroke="#a855f7" stroke-width="3"/>
+      </g>
+
+      <text x="140" y="205" font-size="30" font-weight="700" fill="#f5f3ff">POWER BI</text>
+      <rect x="115" y="225" width="50" height="3" rx="2" fill="#a855f7"/>
+      <text x="140" y="265" font-size="19" fill="#d8b4fe">Modeling · DAX</text>
+      <text x="140" y="295" font-size="19" fill="#d8b4fe">Dashboards</text>
+    </g>
+
+    <!-- GitHub -->
+    <g transform="translate(1295 350)">
+      <rect width="250" height="330" rx="22" fill="url(#card)"
+            stroke="#8b5cf6" stroke-width="2"/>
+      <rect x="1" y="1" width="248" height="328" rx="21"
+            fill="none" stroke="#c084fc" stroke-opacity=".25"/>
+
+      <g transform="translate(125 95)" filter="url(#softGlow)">
+        <circle r="62" fill="#f5f3ff"/>
+        <path d="M-25 -10L-5 -30L20 -20L35 5L25 30L5 40L-15 30L-30 10Z"
+              fill="#211438"/>
+        <path d="M-20 15C-20 35 -5 45 15 35V20C5 25 -5 20 -5 10"
+              fill="#211438"/>
+        <path d="M-10 -20L-20 -35M20 -20L30 -35"
+              stroke="#211438" stroke-width="10" stroke-linecap="round"/>
+      </g>
+
+      <text x="125" y="205" font-size="29" font-weight="700" fill="#f5f3ff">GIT &amp; GITHUB</text>
+      <rect x="100" y="225" width="50" height="3" rx="2" fill="#a855f7"/>
+      <text x="125" y="265" font-size="18" fill="#d8b4fe">Version Control</text>
+      <text x="125" y="295" font-size="18" fill="#d8b4fe">Collaboration</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <path d="M300 745H560M1040 745H1300"
+          stroke="#8b5cf6" stroke-width="2" stroke-opacity=".7"/>
+    <rect x="560" y="710" width="480" height="70" rx="18"
+          fill="#130c24" stroke="#8b5cf6" stroke-width="1.5"/>
+    <text x="800" y="755" font-size="23" letter-spacing="2"
+          fill="#e9d5ff">TURNING DATA INTO DECISIONS</text>
+  </g>
+</svg>
