@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:100D19,50:542078,100:C084FC&height=190&section=header&text=MAHMOUD%20EWIS&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=43&desc=DATA%20ANALYTICS%20%7C%20BUSINESS%20INTELLIGENCE&descSize=15&descAlignY=68&descColor=D8B4FE" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Computer+Science+%26+AI+Graduate;Learning.+Analyzing.+Building.;Turning+Data+into+Actionable+Insights;SQL+%7C+Python+%7C+Power+BI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Computer+Science+%26+AI+Graduate;Learning.+Analyzing.+Building.;Turning+Data+into+Actionable+Insights;SQL+%7C+Excel+%7C+Power+BI+%7C+Python)](https://git.io/typing-svg)
 
 <br/>
 
@@ -21,43 +21,34 @@
 
 Computer Science & Artificial Intelligence graduate from Benha University.
 
-I'm developing my skills in data analysis and business intelligence, with a focus on exploring datasets, cleaning and transforming data, discovering patterns, and communicating insights that support better decisions.
+I'm building practical skills in data analysis and business intelligence. My focus is on preparing and exploring data, answering business questions, identifying trends, and presenting findings in a clear and useful way.
 
-My current learning path combines **SQL, Excel, Power BI, and Python** with practical projects and clear documentation.
+My current learning path combines **SQL, Excel, Power BI, and Python** with hands-on projects and documented analysis.
 
-> My goal is to turn raw data into clear insights and meaningful business decisions.
+> I aim to turn raw data into meaningful insights that support better decisions.
 
 ## Current Focus
 
-| AREA | CURRENT DIRECTION |
+| AREA | FOCUS |
 |:---|:---|
-| Data Analysis | Exploring, cleaning, and analyzing datasets |
-| SQL | Querying, joining, aggregating, and solving business questions |
+| Data Analysis | Data cleaning, exploration, and answering business questions |
+| SQL | Filtering, joins, aggregations, and analytical queries |
 | Excel | Data preparation, formulas, and analysis |
 | Power BI | Data modeling, DAX, and interactive dashboards |
-| Python | Pandas, data cleaning, and exploratory analysis |
-| Git & GitHub | Version control and documenting projects |
+| Python | Pandas, NumPy, and exploratory data analysis |
+| Git & GitHub | Version control, project organization, and documentation |
 
 ## Learning Roadmap
 
-```mermaid
-flowchart LR
-    A(("START")) --> B["Data Foundations"]
-    B --> C["SQL & Excel"]
-    C --> D["Python for Analysis"]
-    D --> E["Power BI & Data Modeling"]
-    E --> F["Business Analysis Projects"]
-    F --> G(("DATA ANALYST"))
-    style A fill:#542078,color:#fff,stroke:#C084FC
-    style G fill:#542078,color:#fff,stroke:#C084FC
-    style B fill:#30134B,color:#fff,stroke:#C084FC
-    style C fill:#30134B,color:#fff,stroke:#C084FC
-    style D fill:#30134B,color:#fff,stroke:#C084FC
-    style E fill:#30134B,color:#fff,stroke:#C084FC
-    style F fill:#30134B,color:#fff,stroke:#C084FC
-```
+| STAGE | LEARNING FOCUS | PRACTICAL OUTCOME |
+|:---|:---|:---|
+| 01 | Data Foundations | Understand datasets, data types, and analytical thinking |
+| 02 | SQL & Excel | Query, clean, summarize, and analyze data |
+| 03 | Python for Analysis | Explore and transform data using Pandas and NumPy |
+| 04 | Power BI | Build data models, measures, and interactive dashboards |
+| 05 | Business Analysis Projects | Deliver end-to-end analysis with insights and recommendations |
 
-*I update this roadmap as I complete learning milestones and practical work.*
+<sub>This roadmap reflects my current learning direction. I'll update it as I complete milestones and projects.</sub>
 
 ## Tools & Technologies
 
@@ -75,38 +66,31 @@ flowchart LR
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-<sub>These badges represent my current learning and project toolkit—not a claim of mastery in every technology.</sub>
+<sub>These badges show the tools in my current learning and project toolkit—not a claim of mastery in every technology.</sub>
 
 ## Selected Work
 
-I'm building a portfolio of practical projects that demonstrate the full analysis workflow:
+I'm developing a portfolio focused on practical business and data questions. Each project will document the analysis process:
 
-- Defining a business question
-- Cleaning and preparing data
-- Exploring trends and relationships
-- Creating meaningful visualizations
-- Presenting findings and recommendations
+- Business problem and key questions
+- Data source and preparation
+- Exploratory analysis
+- Visualizations and dashboarding
+- Findings, limitations, and recommendations
 
-**Projects will be featured here as they are completed and documented.**
+Explore my notebooks and data work on [Kaggle](https://www.kaggle.com/mahmoudweso).
 
-You can also explore my work on [Kaggle](https://www.kaggle.com/mahmoudweso).
+*Project highlights will be added here as each analysis is completed and documented.*
 
-## How I Work
+## My Analysis Workflow
 
-```mermaid
-flowchart LR
-    A["Business Question"] --> B["Collect & Prepare Data"]
-    B --> C["Analyze"]
-    C --> D["Visualize"]
-    D --> E["Communicate Insights"]
-    E --> F["Support Decisions"]
-    style A fill:#30134B,color:#fff,stroke:#C084FC
-    style B fill:#30134B,color:#fff,stroke:#C084FC
-    style C fill:#30134B,color:#fff,stroke:#C084FC
-    style D fill:#30134B,color:#fff,stroke:#C084FC
-    style E fill:#30134B,color:#fff,stroke:#C084FC
-    style F fill:#542078,color:#fff,stroke:#C084FC
-```
+| STEP | WHAT I DO |
+|:---|:---|
+| 01 · Define | Understand the business question |
+| 02 · Prepare | Collect, inspect, and clean the data |
+| 03 · Analyze | Explore patterns, trends, and relationships |
+| 04 · Visualize | Communicate results through charts and dashboards |
+| 05 · Recommend | Present insights that can inform decisions |
 
 ## GitHub Activity
 
