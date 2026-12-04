@@ -29,8 +29,6 @@ My current learning path combines **SQL, Excel, Power BI, and Python** with hand
 
 ## Current Focus
 
-## <span style="color:#C084FC">01 / CURRENT FOCUS</span>
-
 <p align="center">
   <strong>
     <span style="color:#E9D5FF">DATA ANALYTICS</span>
