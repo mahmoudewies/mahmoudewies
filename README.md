@@ -29,34 +29,38 @@ My current learning path combines **SQL, Excel, Power BI, and Python** with hand
 
 ## Current Focus
 
-```mermaid
-flowchart TB
-    A["DATA ANALYTICS<br/>CURRENT FOCUS"]
+<div align="center">
 
-    subgraph SKILLS["CORE SKILLS"]
-        direction LR
-        B["SQL<br/><small>Queries · Joins · Aggregations</small>"]
-        C["EXCEL<br/><small>Formulas · Data Cleaning</small>"]
-        D["PYTHON<br/><small>Pandas · NumPy · EDA</small>"]
-        E["POWER BI<br/><small>Modeling · DAX · Dashboards</small>"]
-    end
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>SQL</strong><br/>
+      <sub>Queries · Joins · Aggregations</sub>
+    </td>
+    <td align="center" width="50%">
+      <strong>EXCEL</strong><br/>
+      <sub>Formulas · Data Cleaning</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>PYTHON</strong><br/>
+      <sub>Pandas · NumPy · EDA</sub>
+    </td>
+    <td align="center">
+      <strong>POWER BI</strong><br/>
+      <sub>Modeling · DAX · Dashboards</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <strong>GIT & GITHUB</strong><br/>
+      <sub>Version Control · Documentation</sub>
+    </td>
+  </tr>
+</table>
 
-    A --> SKILLS
-
-    F["WORKFLOW<br/><small>Git · GitHub · Documentation</small>"]
-    SKILLS --> F
-
-    classDef heading fill:#21152D,stroke:#A855F7,color:#F3E8FF,stroke-width:2px
-    classDef skill fill:#17121F,stroke:#6D28D9,color:#E9D5FF,stroke-width:1px
-    classDef workflow fill:#30134B,stroke:#C084FC,color:#FFFFFF,stroke-width:1.5px
-
-    class A heading
-    class B,C,D,E skill
-    class F workflow
-
-    linkStyle default stroke:#6D28D9,stroke-width:1.2px
-    style SKILLS fill:#100D19,stroke:#39234D,color:#C084FC
-```
+</div>
 
 ## Learning Roadmap
 
