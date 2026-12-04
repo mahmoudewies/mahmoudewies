@@ -13,31 +13,25 @@
 </div>
 
 ---
-## <span style="color:#C084FC">02 / ABOUT ME</span>
+## <span style="color:#C084FC">ABOUT ME</span>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=650&lines=Mahmoud+Ewis;Data+Analytics+%7C+Business+Intelligence;Turning+Data+into+Meaningful+Insights" alt="Mahmoud Ewis - Data Analytics" />
+  <strong>Curious about data. Focused on business impact.</strong>
 </p>
 
 <p align="center">
-  <strong>Computer Science & Artificial Intelligence Graduate</strong><br/>
-  <sub>Benha University</sub>
+  My background in Computer Science & Artificial Intelligence shaped the way I approach problems: with logic, structure, and curiosity.
 </p>
 
 <p align="center">
-  I'm building my path in <strong>Data Analytics</strong> and <strong>Business Intelligence</strong> through practical learning, structured analysis, and hands-on projects.
+  I'm currently developing my skills in <strong>Data Analytics</strong> and <strong>Business Intelligence</strong>, combining technical learning with practical projects to understand how data can answer real business questions.
 </p>
 
 <p align="center">
-  My approach is simple:
-  <br/>
-  <span style="color:#C084FC"><strong>Understand the data. Find the story. Support the decision.</strong></span>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-Data%20Analysis-6D28D9?style=flat-square" />
-  <img src="https://img.shields.io/badge/INTEREST-Business%20Intelligence-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/APPROACH-Hands--On%20Projects-C084FC?style=flat-square" />
+  <strong>
+    <span style="color:#C084FC">My goal:</span>
+    Build meaningful analysis that turns information into better decisions.
+  </strong>
 </p>
 
 ## Current Focus
