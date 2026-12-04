@@ -39,6 +39,7 @@
   <img src="https://img.shields.io/badge/INTEREST-Business%20Intelligence-8B5CF6?style=flat-square" />
   <img src="https://img.shields.io/badge/APPROACH-Hands--On%20Projects-C084FC?style=flat-square" />
 </p>
+
 ## Current Focus
 
 <p align="center">
