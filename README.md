@@ -13,20 +13,32 @@
 </div>
 
 ---
+## <span style="color:#C084FC">02 / ABOUT ME</span>
 
-## About Me
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=650&lines=Mahmoud+Ewis;Data+Analytics+%7C+Business+Intelligence;Turning+Data+into+Meaningful+Insights" alt="Mahmoud Ewis - Data Analytics" />
+</p>
 
-### Mahmoud Ewis
-**Aspiring Data Analyst**
+<p align="center">
+  <strong>Computer Science & Artificial Intelligence Graduate</strong><br/>
+  <sub>Benha University</sub>
+</p>
 
-Computer Science & Artificial Intelligence graduate from Benha University.
+<p align="center">
+  I'm building my path in <strong>Data Analytics</strong> and <strong>Business Intelligence</strong> through practical learning, structured analysis, and hands-on projects.
+</p>
 
-I'm building practical skills in data analysis and business intelligence. My focus is on preparing and exploring data, answering business questions, identifying trends, and presenting findings in a clear and useful way.
+<p align="center">
+  My approach is simple:
+  <br/>
+  <span style="color:#C084FC"><strong>Understand the data. Find the story. Support the decision.</strong></span>
+</p>
 
-My current learning path combines **SQL, Excel, Power BI, and Python** with hands-on projects and documented analysis.
-
-> I aim to turn raw data into meaningful insights that support better decisions.
-
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-Data%20Analysis-6D28D9?style=flat-square" />
+  <img src="https://img.shields.io/badge/INTEREST-Business%20Intelligence-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/APPROACH-Hands--On%20Projects-C084FC?style=flat-square" />
+</p>
 ## Current Focus
 
 <p align="center">
