@@ -29,8 +29,31 @@ My current learning path combines **SQL, Excel, Power BI, and Python** with hand
 
 ## Current Focus
 
+## <span style="color:#C084FC">01 / CURRENT FOCUS</span>
+
 <p align="center">
-  <img src="./assets/current-focus.svg" width="100%" alt="Current Focus - Data Analytics Skills Dashboard"/>
+  <strong>
+    <span style="color:#E9D5FF">DATA ANALYTICS</span>
+    <span style="color:#8B5CF6"> — SKILL DEVELOPMENT</span>
+  </strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-Querying%20%26%20Analysis-6D28D9?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-Data%20Cleaning-7C3AED?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-Pandas%20%26%20NumPy-8B5CF6?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-DAX%20%26%20Dashboards-A855F7?style=for-the-badge&logo=powerbi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Version%20Control-C084FC?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+<p align="center">
+  <sub>
+    <span style="color:#A78BFA">LEARNING</span>
+    &nbsp;•&nbsp;
+    <span style="color:#A78BFA">PRACTICING</span>
+    &nbsp;•&nbsp;
+    <span style="color:#A78BFA">BUILDING PROJECTS</span>
+  </sub>
 </p>
 
 ## Learning Roadmap
