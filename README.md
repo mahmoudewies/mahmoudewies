@@ -29,14 +29,23 @@ My current learning path combines **SQL, Excel, Power BI, and Python** with hand
 
 ## Current Focus
 
-| AREA | FOCUS |
-|:---|:---|
-| Data Analysis | Data cleaning, exploration, and answering business questions |
-| SQL | Filtering, joins, aggregations, and analytical queries |
-| Excel | Data preparation, formulas, and analysis |
-| Power BI | Data modeling, DAX, and interactive dashboards |
-| Python | Pandas, NumPy, and exploratory data analysis |
-| Git & GitHub | Version control, project organization, and documentation |
+```mermaid
+flowchart TB
+    A(["DATA ANALYTICS<br/>CURRENT FOCUS"])
+    A --> B["SQL & DATABASES"]
+    A --> C["EXCEL"]
+    A --> D["PYTHON"]
+    A --> E["POWER BI"]
+    A --> F["GIT & GITHUB"]
+
+    classDef main fill:#542078,stroke:#C084FC,color:#FFFFFF,stroke-width:2px
+    classDef item fill:#30134B,stroke:#A855F7,color:#F3E8FF,stroke-width:1.5px
+
+    class A main
+    class B,C,D,E,F item
+
+    linkStyle default stroke:#8B5CF6,stroke-width:1.5px
+```
 
 ## Learning Roadmap
 
