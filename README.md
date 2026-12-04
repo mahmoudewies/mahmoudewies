@@ -49,16 +49,61 @@ flowchart TB
 
 ## Learning Roadmap
 
-| STAGE | LEARNING FOCUS | PRACTICAL OUTCOME |
-|:---|:---|:---|
-| 01 | Data Foundations | Understand datasets, data types, and analytical thinking |
-| 02 | SQL & Excel | Query, clean, summarize, and analyze data |
-| 03 | Python for Analysis | Explore and transform data using Pandas and NumPy |
-| 04 | Power BI | Build data models, measures, and interactive dashboards |
-| 05 | Business Analysis Projects | Deliver end-to-end analysis with insights and recommendations |
+```mermaid
+flowchart LR
+    A(["DATA<br/>FOUNDATIONS"])
 
-<sub>This roadmap reflects my current learning direction. I'll update it as I complete milestones and projects.</sub>
+    subgraph S1["01 · FOUNDATION"]
+        B["SQL & EXCEL"]
+        B1["Data Queries"]
+        B2["Cleaning & Analysis"]
+        B --> B1 --> B2
+    end
 
+    subgraph S2["02 · ANALYTICS"]
+        C["PYTHON"]
+        C1["Pandas & NumPy"]
+        C2["Exploratory Analysis"]
+        C --> C1 --> C2
+    end
+
+    subgraph S3["03 · BI"]
+        D["POWER BI"]
+        D1["Data Modeling"]
+        D2["DAX & Dashboards"]
+        D --> D1 --> D2
+    end
+
+    subgraph S4["04 · PORTFOLIO"]
+        E["BUSINESS PROJECTS"]
+        E1["End-to-End Analysis"]
+        E2["Insights & Recommendations"]
+        E --> E1 --> E2
+    end
+
+    A --> B
+    B2 --> C
+    C2 --> D
+    D2 --> E
+    E2 --> F(["DATA ANALYST<br/>READY TO APPLY"])
+
+    classDef start fill:#542078,stroke:#C084FC,color:#FFFFFF,stroke-width:2px
+    classDef phase fill:#30134B,stroke:#A855F7,color:#F3E8FF,stroke-width:1.5px
+    classDef detail fill:#100D19,stroke:#6D28D9,color:#D8B4FE
+    classDef finish fill:#6D28D9,stroke:#E9D5FF,color:#FFFFFF,stroke-width:2px
+
+    class A start
+    class B,C,D,E phase
+    class B1,B2,C1,C2,D1,D2,E1,E2 detail
+    class F finish
+
+    style S1 fill:#100D19,stroke:#6D28D9,color:#D8B4FE
+    style S2 fill:#100D19,stroke:#6D28D9,color:#D8B4FE
+    style S3 fill:#100D19,stroke:#6D28D9,color:#D8B4FE
+    style S4 fill:#100D19,stroke:#6D28D9,color:#D8B4FE
+
+    linkStyle default stroke:#8B5CF6,stroke-width:1.5px
+```
 ## Tools & Technologies
 
 ### Data Analysis
@@ -93,14 +138,32 @@ Explore my notebooks and data work on [Kaggle](https://www.kaggle.com/mahmoudwes
 
 ## My Analysis Workflow
 
-| STEP | WHAT I DO |
-|:---|:---|
-| 01 · Define | Understand the business question |
-| 02 · Prepare | Collect, inspect, and clean the data |
-| 03 · Analyze | Explore patterns, trends, and relationships |
-| 04 · Visualize | Communicate results through charts and dashboards |
-| 05 · Recommend | Present insights that can inform decisions |
+```mermaid
+flowchart LR
+    A(["BUSINESS<br/>QUESTION"])
+    B["DATA<br/>COLLECTION"]
+    C["DATA<br/>PREPARATION"]
+    D["EXPLORATORY<br/>ANALYSIS"]
+    E["VISUALIZATION<br/>& DASHBOARDS"]
+    F["INSIGHTS<br/>& FINDINGS"]
+    G(["BUSINESS<br/>DECISIONS"])
 
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G -. "Feedback & New Questions" .-> A
+
+    classDef endpoint fill:#542078,stroke:#C084FC,color:#FFFFFF,stroke-width:2px
+    classDef process fill:#30134B,stroke:#A855F7,color:#F3E8FF,stroke-width:1.5px
+
+    class A,G endpoint
+    class B,C,D,E,F process
+
+    linkStyle default stroke:#8B5CF6,stroke-width:1.5px
+```
 ## GitHub Activity
 
 <div align="center">
