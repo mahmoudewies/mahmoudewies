@@ -29,39 +29,58 @@ My current learning path combines **SQL, Excel, Power BI, and Python** with hand
 
 ## Current Focus
 
-<div align="center">
+<p align="center">
+  <samp>01 — DATA QUERYING</samp>
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <strong>SQL</strong><br/>
-      <sub>Queries · Joins · Aggregations</sub>
-    </td>
-    <td align="center" width="50%">
-      <strong>EXCEL</strong><br/>
-      <sub>Formulas · Data Cleaning</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <strong>PYTHON</strong><br/>
-      <sub>Pandas · NumPy · EDA</sub>
-    </td>
-    <td align="center">
-      <strong>POWER BI</strong><br/>
-      <sub>Modeling · DAX · Dashboards</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <strong>GIT & GITHUB</strong><br/>
-      <sub>Version Control · Documentation</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <strong>SQL</strong><br/>
+  <sub>Queries · Joins · Aggregations · Data Extraction</sub>
+</p>
 
-</div>
+---
 
+<p align="center">
+  <samp>02 — SPREADSHEET ANALYSIS</samp>
+</p>
+
+<p align="center">
+  <strong>Microsoft Excel</strong><br/>
+  <sub>Formulas · Data Cleaning · Analysis</sub>
+</p>
+
+---
+
+<p align="center">
+  <samp>03 — DATA ANALYSIS</samp>
+</p>
+
+<p align="center">
+  <strong>Python</strong><br/>
+  <sub>Pandas · NumPy · Exploratory Data Analysis</sub>
+</p>
+
+---
+
+<p align="center">
+  <samp>04 — BUSINESS INTELLIGENCE</samp>
+</p>
+
+<p align="center">
+  <strong>Power BI</strong><br/>
+  <sub>Data Modeling · DAX · Interactive Dashboards</sub>
+</p>
+
+---
+
+<p align="center">
+  <samp>05 — DEVELOPMENT WORKFLOW</samp>
+</p>
+
+<p align="center">
+  <strong>Git & GitHub</strong><br/>
+  <sub>Version Control · Project Documentation</sub>
+</p>
 ## Learning Roadmap
 
 ```mermaid
